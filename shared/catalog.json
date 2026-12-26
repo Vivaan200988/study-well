@@ -1,0 +1,2522 @@
+[
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Physics",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+    "topics": [
+      "Measurement and units",
+      "Kinematics",
+      "Newton’s laws",
+      "Work and energy",
+      "Gravitation",
+      "Thermodynamics",
+      "Oscillations and waves"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Physics",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+    "topics": [
+      "Electrostatics",
+      "Electromagnetic induction",
+      "Alternating current",
+      "Electromagnetic waves",
+      "Geometrical and wave optics",
+      "Electronic devices"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Mathematics",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+    "topics": [
+      "Sets",
+      "Relations and functions",
+      "Trigonometry",
+      "Coordinate geometry",
+      "Limits and derivatives",
+      "Probability"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Mathematics",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+    "topics": [
+      "Matrices and determinants",
+      "Functions",
+      "Calculus",
+      "Vector geometry",
+      "Linear programming",
+      "Probability"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Chemistry",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+    "topics": [
+      "Atomic structure",
+      "Periodic trends",
+      "Chemical bonds",
+      "Thermodynamics",
+      "Chemical equilibrium"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Chemistry",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+    "topics": [
+      "Solutions",
+      "Electrochemistry",
+      "Reaction kinetics",
+      "Amines",
+      "Biomolecules"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Biology",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
+    "topics": [
+      "Biodiversity",
+      "Cell structure and function",
+      "Plant physiology",
+      "Human physiology"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Biology",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
+    "topics": [
+      "Reproduction",
+      "Genetics",
+      "Evolution",
+      "Human health",
+      "Ecology"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Computer Science",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+    "topics": [
+      "Python data types",
+      "Algorithm design",
+      "Operators and expressions",
+      "Digital ethics",
+      "Intellectual property"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Computer Science",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+    "topics": [
+      "Python functions",
+      "Stacks",
+      "Networks",
+      "Relational databases",
+      "SQL"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Economics",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf",
+    "topics": [
+      "Economic statistics",
+      "Data collection",
+      "Consumer demand",
+      "Production and supply",
+      "Competitive markets"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Economics",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf",
+    "topics": [
+      "National income",
+      "Money and banking",
+      "Balance of payments",
+      "India’s economic reforms",
+      "Economic development"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Accountancy",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf",
+    "topics": [
+      "Accounting concepts",
+      "Recording transactions",
+      "Sole proprietor financial statements"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Accountancy",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf",
+    "topics": [
+      "Partnership accounts",
+      "Company accounts",
+      "Financial statement analysis"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Business Studies",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf",
+    "topics": [
+      "Forms of business",
+      "Business services",
+      "Sources of finance",
+      "Domestic and international trade"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Business Studies",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf",
+    "topics": [
+      "Management principles",
+      "Business environment",
+      "Planning",
+      "Staffing",
+      "Marketing"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Geography",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf",
+    "topics": [
+      "Earth’s origins",
+      "Earth’s interior",
+      "Climate",
+      "India’s physical geography"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Geography",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf",
+    "topics": [
+      "Human geography",
+      "Population distribution",
+      "Human development"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "History",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf",
+    "topics": [
+      "World history",
+      "Early cities",
+      "Nomadic empires"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "History",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf",
+    "topics": [
+      "Harappan civilisation",
+      "Early states",
+      "Colonial rural India"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Psychology",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf",
+    "topics": [
+      "Psychological research methods",
+      "Human development",
+      "Learning",
+      "Memory"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Psychology",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf",
+    "topics": [
+      "Individual differences",
+      "Personality",
+      "Psychological disorders"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Sociology",
+    "level": "Class XI · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf",
+    "topics": [
+      "Society and social science",
+      "Social institutions",
+      "Culture"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Central Board of Secondary Education (CBSE)",
+    "course": "Sociology",
+    "level": "Class XII · 2026–27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf",
+    "topics": [
+      "India’s population",
+      "Rural development",
+      "Industrial societies"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · First-year engineering",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester I · NEP 2024–25",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/02/6.19-N-EXTC.pdf#page=9",
+    "topics": [
+      "Applied mathematics I",
+      "Engineering mechanics",
+      "Electrical and electronic fundamentals",
+      "C programming"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · First-year engineering",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester II · NEP 2024–25",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/02/6.19-N-EXTC.pdf#page=12",
+    "topics": [
+      "Applied mathematics II",
+      "Engineering graphics"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Mathematics for Signal Analysis",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester III · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=15",
+    "topics": [
+      "Laplace transforms",
+      "Fourier series",
+      "Fourier transforms"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Electronic Devices and Linear Circuits",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester III · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=20",
+    "topics": [
+      "Transistor biasing",
+      "MOSFET amplifiers",
+      "Frequency response",
+      "Feedback"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Digital System Design",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester III · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=24",
+    "topics": [
+      "Logic gates",
+      "Boolean algebra",
+      "Karnaugh maps",
+      "Combinational circuits"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Network Theory and Control System",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester III · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=27",
+    "topics": [
+      "Network theorems",
+      "RLC networks",
+      "Poles and zeros",
+      "Feedback control"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Neural Network and Fuzzy Logic",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester IV · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=34",
+    "topics": [
+      "Perceptrons",
+      "Backpropagation",
+      "Fuzzy logic"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Microcontroller",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester IV · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=38",
+    "topics": [
+      "8051 architecture",
+      "Assembly programming",
+      "Timers and counters",
+      "Interrupts"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Analog and Digital Communication",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester IV · NEP 2025–26",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2025/06/6.31-N-B.E.-Electronics-and-Telecommunication-Engineering-Sem-III-IV.pdf#page=42",
+    "topics": [
+      "Amplitude modulation",
+      "Frequency modulation",
+      "Delta modulation",
+      "Huffman coding"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Third-year engineering",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester V · 2019 C scheme",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2021/11/6.5-T.E.-EXTC1.pdf#page=8",
+    "topics": [
+      "Digital communication",
+      "Discrete-time signal processing",
+      "Digital VLSI",
+      "Random signal analysis"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Digital Communication",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester V · 2019 C scheme",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2021/11/6.5-T.E.-EXTC1.pdf#page=12",
+    "topics": [
+      "Information theory",
+      "Source coding",
+      "Channel codes",
+      "Viterbi decoding",
+      "Digital modulation"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Third-year engineering",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester VI · 2019 C scheme",
+    "url": "https://mu.ac.in/old/wp-content/uploads/2021/11/6.5-T.E.-EXTC1.pdf#page=10",
+    "topics": [
+      "Antennas and electromagnetics",
+      "Computer networks",
+      "Image processing",
+      "Machine vision",
+      "Neural networks"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Microwave Engineering",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester VII · 2019 C scheme",
+    "url": "https://vcet.edu.in/wp-content/uploads/2022/07/Corrected-Final-BE-EXTC-R2019-Syllabus.pdf",
+    "topics": [
+      "Waveguide modes",
+      "Cutoff frequency",
+      "Microwave bands",
+      "Planar transmission lines"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Mobile Communication System",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester VII · 2019 C scheme",
+    "url": "https://vcet.edu.in/wp-content/uploads/2022/07/Corrected-Final-BE-EXTC-R2019-Syllabus.pdf",
+    "topics": [
+      "GSM architecture",
+      "Radio channels",
+      "Cellular handoff",
+      "Packet radio"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "University of Mumbai",
+    "course": "EXTC · Optical Communication and Networks",
+    "level": "B.E. Electronics and Telecommunication Engineering · Semester VIII · 2019 C scheme",
+    "url": "https://vcet.edu.in/wp-content/uploads/2022/07/Corrected-Final-BE-EXTC-R2019-Syllabus.pdf",
+    "topics": [
+      "Optical fibres",
+      "Fibre dispersion",
+      "Wavelength-division multiplexing",
+      "Optical sources and detectors"
+    ],
+    "region": "India"
+  },
+  {
+    "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+    "course": "6.0001 · Introduction to Computer Science and Programming in Python",
+    "level": "Undergraduate · Fall 2016",
+    "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+    "topics": [
+      "Python programming",
+      "Algorithms",
+      "Data structures",
+      "Computational problem solving"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+    "course": "18.06SC · Linear Algebra",
+    "level": "Undergraduate · Fall 2011",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "topics": [
+      "Linear systems",
+      "Subspaces",
+      "Least squares",
+      "Determinants",
+      "Eigenvalues",
+      "Positive definite matrices"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+    "course": "18.01SC · Single Variable Calculus",
+    "level": "Undergraduate · Fall 2010",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "topics": [
+      "Differentiation",
+      "Inverse functions",
+      "Mean value theorem",
+      "Antiderivatives",
+      "Definite integrals"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "College Board",
+    "course": "AP Calculus AB",
+    "level": "Advanced Placement",
+    "url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab",
+    "topics": [
+      "Limits",
+      "Differentiation",
+      "Rates of change",
+      "Optimization",
+      "Integration"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "College Board",
+    "course": "AP Biology",
+    "level": "Advanced Placement",
+    "url": "https://apstudents.collegeboard.org/courses/ap-biology",
+    "topics": [
+      "Cellular energy",
+      "Cell signalling",
+      "Heredity",
+      "Gene regulation",
+      "Natural selection"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "College Board",
+    "course": "AP Statistics",
+    "level": "Advanced Placement",
+    "url": "https://apstudents.collegeboard.org/courses/ap-statistics",
+    "topics": [
+      "Statistical inference",
+      "Confidence intervals",
+      "Significance testing",
+      "Population proportions and means"
+    ],
+    "region": "United States"
+  },
+  {
+    "institution": "AQA",
+    "course": "Mathematics (8300)",
+    "level": "GCSE",
+    "url": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/specification-at-a-glance",
+    "topics": [
+      "Number",
+      "Algebra",
+      "Ratio and proportion",
+      "Geometry",
+      "Probability",
+      "Statistics"
+    ],
+    "region": "United Kingdom"
+  },
+  {
+    "institution": "AQA",
+    "course": "Physics (8463)",
+    "level": "GCSE",
+    "url": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/specification-at-a-glance",
+    "topics": [
+      "Energy",
+      "Electricity",
+      "Atomic structure",
+      "Forces",
+      "Waves",
+      "Magnetism",
+      "Space physics"
+    ],
+    "region": "United Kingdom"
+  },
+  {
+    "institution": "The Open University (OpenLearn)",
+    "course": "Introduction to bookkeeping and accounting",
+    "level": "Introductory",
+    "url": "https://www.open.edu/openlearn/money-business/introduction-bookkeeping-and-accounting/",
+    "topics": [
+      "Double-entry accounting",
+      "Ledger accounts",
+      "Trial balance",
+      "Balance sheets",
+      "Profit and loss"
+    ],
+    "region": "United Kingdom"
+  },
+  {
+    "institution": "University of São Paulo (USP)",
+    "course": "MAC0110 · Introdução à Computação",
+    "level": "Undergraduate",
+    "url": "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=mac0110",
+    "topics": [
+      "Algorithms",
+      "Program control flow",
+      "Functions and parameters",
+      "Testing and debugging"
+    ],
+    "region": "Brazil"
+  },
+  {
+    "institution": "Australian National University",
+    "course": "COMP1100 · Programming as Problem Solving",
+    "level": "Undergraduate · 2026",
+    "url": "https://programsandcourses.anu.edu.au/2026/course/COMP1100",
+    "topics": [
+      "Functional programming",
+      "Recursion",
+      "Type systems",
+      "Pattern matching",
+      "Algorithmic complexity"
+    ],
+    "region": "Australia"
+  },
+  {
+    "institution": "NSW Education Standards Authority",
+    "course": "Mathematics Advanced",
+    "level": "Years 11–12 · 2024 syllabus",
+    "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-advanced-11-12-2024/content",
+    "topics": [],
+    "region": "Australia"
+  },
+  {
+    "institution": "Department of Basic Education",
+    "course": "Physical Sciences",
+    "level": "Grades 10–12 · CAPS",
+    "url": "https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20%20PHYSICAL%20SCIENCE%20WEB.pdf",
+    "topics": [
+      "Motion and forces",
+      "Electromagnetism",
+      "Chemical bonding",
+      "Molecular structure",
+      "Ideal gases",
+      "Optics"
+    ],
+    "region": "South Africa"
+  },
+  {
+    "institution": "Department of Basic Education",
+    "course": "Mathematics",
+    "level": "Grades 10–12 · CAPS",
+    "url": "https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253",
+    "topics": [
+      "Functions",
+      "Sequences",
+      "Financial mathematics",
+      "Calculus",
+      "Geometry",
+      "Probability",
+      "Statistics"
+    ],
+    "region": "South Africa"
+  },
+  {
+    "institution": "Singapore Examinations and Assessment Board",
+    "course": "Additional Mathematics (4049)",
+    "level": "GCE O Level · 2026",
+    "url": "https://isomer-user-content.by.gov.sg/334/f4aaac1d-0d7f-492b-88d9-43e392418490/4049_y26_sy.pdf",
+    "topics": [
+      "Quadratic functions",
+      "Equations and inequalities",
+      "Polynomial functions"
+    ],
+    "region": "Singapore"
+  },
+  {
+    "institution": "Cambridge International Education",
+    "course": "Economics (9708)",
+    "level": "AS & A Level · 2026–28",
+    "url": "https://www.cambridgeinternational.org/Images/697423-2026-2028-syllabus.pdf",
+    "topics": [
+      "Scarcity and opportunity cost",
+      "Resource allocation",
+      "Production possibilities",
+      "Supply and demand",
+      "Elasticity",
+      "Market failure"
+    ],
+    "region": "International"
+  },
+  {
+    "branch": "Information Technology",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/765597.30%20%28R-A%29%20B.E%20%28Information%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Information Technology",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/765597.30%20%28R-A%29%20B.E%20%28Information%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Com Sci and Eng - Internet  of Things and Cyber Security Including Block Chain Technology",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/220987.29%20%28R-A%29%20B.E%20%28Com%20Sci%20and%20Eng%20-%20Internet%20%20of%20Things%20and%20Cyber%20Security%20Including%20Block%20Chain%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          25,
+          25,
+          25,
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Com Sci and Eng - Internet  of Things and Cyber Security Including Block Chain Technology",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/220987.29%20%28R-A%29%20B.E%20%28Com%20Sci%20and%20Eng%20-%20Internet%20%20of%20Things%20and%20Cyber%20Security%20Including%20Block%20Chain%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electronics and Telecommunication Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/221487.28%20%28R-A%29%20B.E%20%28Electronics%20and%20Telecommunication%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC101",
+        "pages": [
+          18,
+          18,
+          18,
+          19,
+          19,
+          19
+        ]
+      },
+      {
+        "code": "BSC102",
+        "pages": [
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics and Telecommunication Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/221487.28%20%28R-A%29%20B.E%20%28Electronics%20and%20Telecommunication%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC201",
+        "pages": [
+          67,
+          67,
+          68,
+          68,
+          68,
+          68
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics & Computer Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/71610_7.27%20%28R-A%29%20Electronics%20%26%20Computer%20Engineering%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics and Biomedical Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/830827.26%20%28R-A%29%20B.E%20%28Electronics%20and%20Biomedical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics and Biomedical Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/830827.26%20%28R-A%29%20B.E%20%28Electronics%20and%20Biomedical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electronics Engineering - VLSI Design  and Technology",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/922457.25%20%28R-A%29%20B.E%20%28Electronics%20Engineering%20-%20VLSI%20Design%20%20and%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          24,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics Engineering - VLSI Design  and Technology",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/922457.25%20%28R-A%29%20B.E%20%28Electronics%20Engineering%20-%20VLSI%20Design%20%20and%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electronics Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/694377.24%20%28R-A%29%20B.E%20%28Electronics%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/694377.24%20%28R-A%29%20B.E%20%28Electronics%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Electronics and Computer Science",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/583937.23%20%28R-A%29%20B.E%20%28Electronics%20and%20Computer%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29%20%281%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electronics and Computer Science",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/583937.23%20%28R-A%29%20B.E%20%28Electronics%20and%20Computer%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29%20%281%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electrical Engineering – Power Electronics & Drivers",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/923667.22%20%28R-A%29%20B.E%20%28Electrical%20Engineering%20%E2%80%93%20Power%20Electronics%20%26%20Drivers%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electrical Engineering – Power Electronics & Drivers",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/923667.22%20%28R-A%29%20B.E%20%28Electrical%20Engineering%20%E2%80%93%20Power%20Electronics%20%26%20Drivers%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electrical Engineering – Electronics & Power",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/988117.21%20%28R-A%29%20B.E%20%28Electrical%20Engineering%20%E2%80%93%20Electronics%20%26%20Power%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electrical Engineering – Electronics & Power",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/988117.21%20%28R-A%29%20B.E%20%28Electrical%20Engineering%20%E2%80%93%20Electronics%20%26%20Power%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Data Science",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/978487.14%20%28R-A%29%20B.E%20%28Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Data Science",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/978487.14%20%28R-A%29%20B.E%20%28Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science and Information Technology",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/602997.13%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Information%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Computer Science and Information Technology",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/602997.13%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Information%20Technology%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science and Engineering – Data Science",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/924647.12%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Engineering%20%E2%80%93%20Data%20Science%29%20%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Computer Science and Engineering – Data Science",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/924647.12%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Engineering%20%E2%80%93%20Data%20Science%29%20%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science & Engineering – Artificial Intelligence and Machine Learning",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/684587.11%20%28R-A%29%20B.E%20%28Computer%20Science%20%26%20Engineering%20%E2%80%93%20Artificial%20Intelligence%20and%20Machine%20Learning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Computer Science & Engineering – Artificial Intelligence and Machine Learning",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values",
+      "Applied Mathematics II",
+      "Elective Physics"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/684587.11%20%28R-A%29%20B.E%20%28Computer%20Science%20%26%20Engineering%20%E2%80%93%20Artificial%20Intelligence%20and%20Machine%20Learning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science and Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/521777.10%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          25,
+          25,
+          25,
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Computer Science and Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/521777.10%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electrical & Computer Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/996667.20%20%28R-A%29%20B.E%20%28Electrical%20%26%20Computer%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          24,
+          24,
+          24,
+          25,
+          25,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electrical & Computer Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/996667.20%20%28R-A%29%20B.E%20%28Electrical%20%26%20Computer%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Electrical Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/722187.19%20%28R-A%29%20B.E%20%28Electrical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          23,
+          23,
+          24,
+          24,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Electrical Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/722187.19%20%28R-A%29%20B.E%20%28Electrical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Data Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/271917.17%20%28R-A%29%20B.E%20%28Data%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Data Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/271917.17%20%28R-A%29%20B.E%20%28Data%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science and Design",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/557087.16%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Design%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Science and Design",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/557087.16%20%28R-A%29%20B.E%20%28Computer%20Science%20and%20Design%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Artificial Intelligence (AI) and Data Science",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/344637.15%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20%28AI%29%20and%20Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          25,
+          25,
+          25,
+          26,
+          26,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Artificial Intelligence (AI) and Data Science",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/344637.15%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20%28AI%29%20and%20Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Computer Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/985767.9%20%28R-A%29%20B.E%20%28COMPUTER%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC101",
+        "pages": [
+          19,
+          19,
+          19,
+          20,
+          20,
+          20
+        ]
+      },
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Computer Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/985767.9%20%28R-A%29%20B.E%20%28COMPUTER%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC201",
+        "pages": [
+          68,
+          68,
+          68,
+          68,
+          68,
+          69
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Artificial Intelligence and Machine Learning",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/691107.8%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20and%20Machine%20Learning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          25,
+          25,
+          26,
+          26,
+          26,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Artificial Intelligence and Machine Learning",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/691107.8%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20and%20Machine%20Learning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Artificial Intelligence and Data Science",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/716617.7%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20and%20Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          25,
+          25,
+          25,
+          26,
+          26,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Artificial Intelligence and Data Science",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/716617.7%20%28R-A%29%20B.E%20%28Artificial%20Intelligence%20and%20Data%20Science%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Construction Engg",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/954357.6%20%28R%29%20B.E%20%28Construction%20Engg%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Construction Engg",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/954357.6%20%28R%29%20B.E%20%28Construction%20Engg%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Civil Engineering and Infrastructure",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/562507.5%20%28R-A%29%20B.E%20%28Civil%20Engineering%20and%20Infrastructure%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Civil Engineering and Infrastructure",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/562507.5%20%28R-A%29%20B.E%20%28Civil%20Engineering%20and%20Infrastructure%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Civil Engineering and Planning",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/777447.4%20%28R-A%29%20B.E%20%28Civil%20Engineering%20and%20Planning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Civil Engineering and Planning",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/777447.4%20%28R-A%29%20B.E%20%28Civil%20Engineering%20and%20Planning%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  },
+  {
+    "branch": "Civil Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/416157.3%20%28R-A%29%20B.E%20%28Civil%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC101",
+        "pages": [
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ]
+      },
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Civil Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/416157.3%20%28R-A%29%20B.E%20%28Civil%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC201",
+        "pages": [
+          68,
+          68,
+          68,
+          68,
+          69,
+          69
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Chemical Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/832877.2%20%28R-A%29%20B.E%20%28Chemical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=13",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          23,
+          24,
+          24,
+          24,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Chemical Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/832877.2%20%28R-A%29%20B.E%20%28Chemical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=15",
+    "scheme": true
+  },
+  {
+    "branch": "Biomedical Engineering",
+    "course": "First-year subjects · Semester I",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester I · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics I",
+      "Applied Physics",
+      "Applied Chemistry",
+      "Engineering Mechanics",
+      "Basic Electrical and Electronics Engineering",
+      "Applied Physics Lab",
+      "Applied Chemistry Lab",
+      "Engineering Mechanics Lab",
+      "Basic Electrical and Electronics Engineering Lab",
+      "Professional and Communication Ethics",
+      "Engineering Workshop I",
+      "C Programming",
+      "Induction and Universal Human Values"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/178697.1%20%28R-A%29%20B.E%20%28Biomedical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=12",
+    "scheme": true,
+    "moduleGuides": [
+      {
+        "code": "BSC102",
+        "pages": [
+          23,
+          24,
+          24,
+          24,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "branch": "Biomedical Engineering",
+    "course": "First-year subjects · Semester II",
+    "institution": "University of Mumbai",
+    "region": "India",
+    "level": "Undergraduate · Semester II · revised NEP 2024–25",
+    "topics": [
+      "Applied Mathematics II",
+      "Elective Physics",
+      "Elective Chemistry",
+      "Engineering Graphics",
+      "Program Core Course",
+      "Elective Physics Lab",
+      "Elective Chemistry Lab",
+      "Engineering Graphics Lab",
+      "Program Core Lab",
+      "Social Science and Community Services",
+      "Indian Knowledge System",
+      "Engineering Workshop II",
+      "Python Programming"
+    ],
+    "url": "https://mu.ac.in/admin/upload/circular/178697.1%20%28R-A%29%20B.E%20%28Biomedical%20Engineering%29%20Revised%20%28Sem%20I%20%26%20II%29%20UG%202024-25%20%28NEP%202020%29.pdf#page=14",
+    "scheme": true
+  }
+]

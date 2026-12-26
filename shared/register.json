@@ -1,0 +1,7 @@
+{
+  "grades": "SELECT g.class_id,g.semester,g.score,g.total,g.kt,l.handle FROM class_grades g JOIN learners l ON l.owner=g.student JOIN classrooms c ON c.id=g.class_id WHERE c.teacher=? OR g.student=? ORDER BY semester DESC",
+  "notes": "SELECT n.class_id,n.day,n.note,l.handle FROM absence_notes n JOIN learners l ON l.owner=n.student JOIN classrooms c ON c.id=n.class_id WHERE c.teacher=? OR n.student=? ORDER BY day DESC",
+  "grade": "INSERT INTO class_grades SELECT m.class_id,m.student,?,?,?,? FROM class_members m JOIN learners l ON l.owner=m.student JOIN classrooms c ON c.id=m.class_id WHERE c.teacher=? AND c.id=? AND l.code=? ON CONFLICT(class_id,student,semester) DO UPDATE SET score=excluded.score,total=excluded.total,kt=excluded.kt",
+  "reason": "INSERT INTO absence_notes SELECT class_id,student,day,? FROM attendance WHERE class_id=? AND student=? AND day=? AND status IN ('absent','bunked','excused') ON CONFLICT(class_id,student,day) DO UPDATE SET note=excluded.note",
+  "bulk": "INSERT OR IGNORE INTO attendance SELECT m.class_id,m.student,?,'present',c.teacher,unixepoch() FROM class_members m JOIN classrooms c ON c.id=m.class_id WHERE c.teacher=? AND c.id=?"
+}

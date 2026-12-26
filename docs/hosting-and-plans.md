@@ -1,0 +1,32 @@
+# Studywell accounts, cloud storage and launch plans
+
+Reviewed November 29, 2026 against the v17 source and the provider documentation below.
+
+## Login and saved work
+
+On the existing Sites deployment, students sign in through ChatGPT. Sites supplies a verified identity to the Worker, which derives the same storage owner on subsequent visits. D1 stores profiles, class membership, results, attendance, schedules and private AI conversation records. R2 stores uploaded files. Saving across devices requires signing in to the same account. Students can use a Google account through the platform login. They do not need a Google Drive connection, browser plugin or personal storage subscription. [Studywell architecture](../README.md)
+
+The separate Python deployment supports direct Google sign-in. Register an OAuth web client with the exact HTTPS callback at `<origin>/api/google/callback`. Configure `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` and `STUDYWELL_ORIGIN` on the server. The backend uses state and PKCE, queries Google's UserInfo endpoint and binds the account to Google's stable subject ID. A matching email on an existing password account sends the student back to password login. For future linking, require the student to authenticate both identities, keep their existing Studywell owner ID, and record a unique provider/subject association. Deploying this Python setting alone cannot enable a direct Google button on Sites. [Studywell implementation](../backend/google_login.py) · [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect)
+
+## Student privacy and recovery
+
+Keep uploaded files in a private bucket. Route access through the authenticated API and check ownership, active class membership or the learner's current sharing grant on each download. In the owner panel, use an allowlisted account identity, scope each operation and keep an audit trail. For the owner account, enable available identity-provider MFA and keep recovery codes offline. Hide class join links, student contact details and profile data from public listings. Give students controls for sharing, AI memory and deletion. For school-age groups, review the school's safeguarding and consent requirements before collecting recordings or expanding a public profile. [Studywell access model](OPERATIONS.md) · [Cloudflare R2 access](https://developers.cloudflare.com/r2/buckets/public-buckets/)
+
+The existing admin snapshot covers managed academic content. A hosted disaster-recovery copy also needs the database, private files, their matching object keys and an independent secure copy of the AI memory encryption key. D1 documents point-in-time recovery windows of seven days on Workers Free and thirty days on Workers Paid. Sites manages the live bindings. Confirm the hosting operator's actual plan, export capabilities and recovery access before advertising a retention period. No live restore or production export was performed for this review. [D1 Time Travel](https://developers.cloudflare.com/d1/reference/time-travel/)
+
+For a recovery drill, create a disposable dataset with two students, a teacher, a class, a private upload and a revoked share. Capture the database and object inventory at a consistent write boundary, record file checksums, then restore them into separate test bindings. Verify restored membership, private downloads, file integrity, revoked access and deleted-account restrictions before any cutover. For the native deployment, uploaded PDFs are already in SQLite, so use the SQLite online backup procedure. A production recovery should replay any deletion requests made after the backup and reconcile session revocations. [Native backup and restore](OPERATIONS.md#backup-and-recovery)
+
+## Lectures and group study
+
+A host can create a meeting in Google Meet or Microsoft Teams and attach its HTTPS join link to the class session. Publishing a link requires no Google Calendar integration. Scope each link to the intended class or invited group. Use the provider's restricted access or organizer-managed lobby because a participant can forward a link. Keep recording off by default and let teachers confirm attendance. The provider controls meeting duration, features, recording and admission. Clicking Join verifies only that a student opened the link. [Google Meet scheduling and access](https://support.google.com/meet/answer/9302870?hl=en) · [Teams classroom meeting safety](https://support.microsoft.com/en-us/teams/education/quick-start/set-up-meeting-roles-and-safety)
+
+## Suggested Indian launch prices
+
+| Plan | Suggested price | Included at launch |
+| --- | --- | --- |
+| Free | ₹0 | Syllabus, class resources, attendance, linked live sessions, practice and standard source tools. |
+| Plus | ₹99/month or ₹999/year | Higher upload, document-selection and mock limits. Enable advanced AI only after configuring a suitable provider and publishing a measurable allowance. |
+
+These amounts are proposed retail prices. V17's defaults give Free 8 MB per upload, five selected sources and up to 20 mock questions. Premium defaults are 16 MB, eight sources and up to 40 questions. The owner can configure limits. To set a sustainable allowance, measure storage GB-months, storage read/write operations, database rows read/written, model usage per active subscriber, payment fees and refunds. Hosting through Sites may have different allowances from a directly billed Cloudflare account. [Studywell plan defaults](../shared/ai-plans.json) · [R2 pricing](https://developers.cloudflare.com/r2/pricing/) · [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/)
+
+Publish the price, billing interval, renewal terms and cancellation path before opening checkout. Keep live payments disabled until the merchant account and server secrets are configured and the integration has passed a sandbox payment, refund, expiry and webhook replay test. Bind a purchase to a server-created order and immutable price, verify the payable amount and currency with the provider, and grant access only on a verified successful payment. For Razorpay, verify the signature over the original request bytes, deduplicate events and handle out-of-order delivery. Existing complimentary access remains a separate grant. [Razorpay webhook validation](https://razorpay.com/docs/webhooks/validate-test/) · [Razorpay merchant terms](https://razorpay.com/terms/)

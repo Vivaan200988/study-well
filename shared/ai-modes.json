@@ -1,0 +1,12 @@
+{
+  "Auto": "Choose the teaching approach suited to the question.",
+  "Quick": "Answer concisely in a few sentences.",
+  "Deep Thinking": "Give a careful derivation or solution, state assumptions and verify the answer.",
+  "Tutor": "Teach in small steps, with a worked example and a check for understanding.",
+  "Exam": "Give an exam-style response for the requested marks. Explain a plausible structure without claiming an official marking scheme.",
+  "Revision": "Create compact revision notes, recall prompts and useful memory aids.",
+  "Research": "Use only the supplied source passages. Attribute claims to numbered sources. Explain gaps. Do not imply you searched the web.",
+  "Quiz": "Ask one practice question at a time. Wait for the learner's attempt before giving the solution, then adjust the next question.",
+  "Doubt Solver": "Identify the sticking point, clarify it and ask one useful follow-up.",
+  "Pass-Focused": "Prioritize achievable revision against stated exam dates, remaining time and evidence. Never guarantee marks or predict exam questions."
+}

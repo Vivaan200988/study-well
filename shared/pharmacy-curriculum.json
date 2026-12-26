@@ -1,0 +1,3839 @@
+{
+  "sources": [
+    {
+      "id": "pci-2016",
+      "title": "PCI Rules and Syllabus for the Bachelor of Pharmacy Course, CBCS",
+      "url": "https://pci.gov.in/documents/1277/Syllabus_B_Pharm_Y4DhvIW.pdf"
+    },
+    {
+      "id": "pci-2026",
+      "title": "PCI B.Pharm syllabus aligned with NEP 2020, 2026–27",
+      "url": "https://pci.gov.in/documents/1455/B.Pharm_Syllabus_2026-_NEP2020_compressed.pdf"
+    }
+  ],
+  "schemes": [
+    {
+      "id": "pci-2026",
+      "source": "pci-2026",
+      "label": "PCI 2026–27 · NEP curriculum",
+      "semesters": [
+        {
+          "semester": 1,
+          "subjects": [
+            {
+              "code": "BP101T",
+              "name": "Basics of Python Programming for Pharmaceutical Sciences (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Python programming"
+                  ],
+                  "page": 54
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Control Structures & Functions"
+                  ],
+                  "page": 55
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Data Structures & File Handling"
+                  ],
+                  "page": 55
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Data Handling with Pandas"
+                  ],
+                  "page": 55
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Data Visualization with Matplotlib"
+                  ],
+                  "page": 55
+                }
+              ],
+              "page": 54
+            },
+            {
+              "code": "BP102T",
+              "name": "General Pharmacy (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to the Profession of Pharmacy"
+                  ],
+                  "page": 58
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Introduction to Pharmaceutical Calculations and Dosage Forms"
+                  ],
+                  "page": 58
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Solid Dosage Forms"
+                  ],
+                  "page": 58
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Monophasic and Biphasic Liquids"
+                  ],
+                  "page": 58
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Semisolid Dosage Forms"
+                  ],
+                  "page": 59
+                }
+              ],
+              "page": 57
+            },
+            {
+              "code": "BP103T",
+              "name": "Healthcare Psychology and Communication Skills (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Psychology in Healthcare"
+                  ],
+                  "page": 61
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Developmental and Behavioural Psychology"
+                  ],
+                  "page": 61
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Foundations of Health Communication"
+                  ],
+                  "page": 61
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Professional Communication in Healthcare Settings"
+                  ],
+                  "page": 61
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Health Psychology and Behavioural Interventions"
+                  ],
+                  "page": 61
+                }
+              ],
+              "page": 60
+            },
+            {
+              "code": "BP104T",
+              "name": "Human Anatomy, Physiology and Pathophysiology I (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to human body"
+                  ],
+                  "page": 63
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Integumentary system and wound healing"
+                  ],
+                  "page": 64
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Body fluids, blood and lymphatic system"
+                  ],
+                  "page": 64
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Peripheral nervous system"
+                  ],
+                  "page": 64
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Cardiovascular system"
+                  ],
+                  "page": 65
+                }
+              ],
+              "page": 63
+            },
+            {
+              "code": "BP105T",
+              "name": "Introduction to Pharmacognosy (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals of Pharmacognosy"
+                  ],
+                  "page": 66
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Cultivation, Collection, Processing and Storage of Drugs of Natural Origin"
+                  ],
+                  "page": 67
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Quality Control of Drugs of Natural Origin (WHO Guidelines)"
+                  ],
+                  "page": 67
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Introduction to Metabolites of Plant Origin"
+                  ],
+                  "page": 67
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Phyto-therapeutic Agents"
+                  ],
+                  "page": 67
+                }
+              ],
+              "page": 66
+            },
+            {
+              "code": "BP106T",
+              "name": "Pharmaceutical Inorganic and Analytical Chemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to pharmaceutical analysis"
+                  ],
+                  "page": 69
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Acid-Base Chemistry and Buffer Systems in Pharmacy"
+                  ],
+                  "page": 69
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Acid base titrations"
+                  ],
+                  "page": 69
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Gastrointestinal agents"
+                  ],
+                  "page": 70
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Miscellaneous Compounds"
+                  ],
+                  "page": 70
+                }
+              ],
+              "page": 68
+            },
+            {
+              "code": "BP107P",
+              "name": "General Pharmacy (Practical)",
+              "units": [],
+              "page": 71
+            },
+            {
+              "code": "BP108P",
+              "name": "Healthcare Psychology and Communication Skills (Practical)",
+              "units": [],
+              "page": 73
+            },
+            {
+              "code": "BP109P",
+              "name": "Human Anatomy, Physiology and Pathophysiology I (Practical)",
+              "units": [],
+              "page": 75
+            },
+            {
+              "code": "BP110P",
+              "name": "Introduction to Pharmacognosy (Practical)",
+              "units": [],
+              "page": 77
+            },
+            {
+              "code": "BP111P",
+              "name": "Pharmaceutical Inorganic and Analytical Chemistry (Practical)",
+              "units": [],
+              "page": 79
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            {
+              "code": "BP201T",
+              "name": "Applied Biostatistics and Data Analytics for Pharmaceutical Sciences (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Descriptive Statistics"
+                  ],
+                  "page": 82
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Probability & Statistical Distributions in Healthcare"
+                  ],
+                  "page": 83
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Sampling & Statistical Inference"
+                  ],
+                  "page": 83
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Basics of Correlation & Regression"
+                  ],
+                  "page": 83
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Statistical Analysis Using Python – Case based learning"
+                  ],
+                  "page": 83
+                }
+              ],
+              "page": 82
+            },
+            {
+              "code": "BP202T",
+              "name": "Biochemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Enzymology"
+                  ],
+                  "page": 85
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "a. Introduction about biomolecules – Introduction of carbohydrate, lipids,"
+                  ],
+                  "page": 86
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Lipid metabolism"
+                  ],
+                  "page": 86
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Amino acids and protein metabolism"
+                  ],
+                  "page": 86
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Nucleic acid metabolism and genetic information transfer"
+                  ],
+                  "page": 87
+                }
+              ],
+              "page": 85
+            },
+            {
+              "code": "BP203T",
+              "name": "Human Anatomy, Physiology and Pathophysiology II (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Nervous System"
+                  ],
+                  "page": 89
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Gastrointestinal System"
+                  ],
+                  "page": 89
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "a) Respiratory System"
+                  ],
+                  "page": 89
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Endocrine System"
+                  ],
+                  "page": 89
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Reproductive System and Cancer"
+                  ],
+                  "page": 90
+                }
+              ],
+              "page": 88
+            },
+            {
+              "code": "BP204T",
+              "name": "Pharmaceutical Organic Chemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Aliphatic Saturated Hydrocarbons –"
+                  ],
+                  "page": 92
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Aliphatic Unsaturated Hydrocarbons – -"
+                  ],
+                  "page": 92
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Alkyl Halides"
+                  ],
+                  "page": 92
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    ": Benzene and Its Derivatives – -"
+                  ],
+                  "page": 93
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Carbonyl Compounds -"
+                  ],
+                  "page": 93
+                }
+              ],
+              "page": 91
+            },
+            {
+              "code": "BP205T",
+              "name": "Pharmacognosy and Phytochemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Metabolic Pathways and Biogenetic Studies –"
+                  ],
+                  "page": 95
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Primary Metabolites –"
+                  ],
+                  "page": 95
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Secondary Metabolites –"
+                  ],
+                  "page": 95
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Extraction Methods for Medicinal Plants –"
+                  ],
+                  "page": 96
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Overview of Isolation, Identification and Characterization"
+                  ],
+                  "page": 96
+                }
+              ],
+              "page": 94
+            },
+            {
+              "code": "BP206T",
+              "name": "Physical Pharmaceutics (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Solubility distribution phenomenon & buffers"
+                  ],
+                  "page": 99
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Interfacial phenomenon"
+                  ],
+                  "page": 99
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Colloidal and Coarse Dispersion"
+                  ],
+                  "page": 99
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Rheological studies"
+                  ],
+                  "page": 99
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Micromeritics"
+                  ],
+                  "page": 100
+                }
+              ],
+              "page": 98
+            },
+            {
+              "code": "BP207P",
+              "name": "Biochemistry (Practical)",
+              "units": [],
+              "page": 101
+            },
+            {
+              "code": "BP208P",
+              "name": "Human Anatomy, Physiology and Pathophysiology II (Practical)",
+              "units": [],
+              "page": 103
+            },
+            {
+              "code": "BP209P",
+              "name": "Pharmaceutical Organic Chemistry (Practical)",
+              "units": [],
+              "page": 105
+            },
+            {
+              "code": "BP210P",
+              "name": "Pharmacognosy and Phytochemistry (Practical)",
+              "units": [],
+              "page": 107
+            },
+            {
+              "code": "BP211P",
+              "name": "Physical Pharmaceutics (Practical)",
+              "units": [],
+              "page": 109
+            },
+            {
+              "code": "BP212P SEC1",
+              "name": "Communication Skills (Practical) (elective option)",
+              "units": [],
+              "page": 272
+            },
+            {
+              "code": "BP212P SEC2",
+              "name": "Mental Well-Being, Stress and Conflict Management (Practical) (elective option)",
+              "units": [],
+              "page": 274
+            },
+            {
+              "code": "BP212P SEC3",
+              "name": "Fundamentals of Computer Operations (Practical) (elective option)",
+              "units": [],
+              "page": 276
+            }
+          ]
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            {
+              "code": "BP301T",
+              "name": "Introduction to Machine Learning in Pharmaceutical Sciences (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Foundations of Machine Learning"
+                  ],
+                  "page": 114
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Regression Models in Healthcare"
+                  ],
+                  "page": 114
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Classification Models in Clinical Applications"
+                  ],
+                  "page": 114
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Tree-Based Models & Ensemble Learning"
+                  ],
+                  "page": 115
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Unsupervised Learning & Practical Case Studies"
+                  ],
+                  "page": 115
+                }
+              ],
+              "page": 113
+            },
+            {
+              "code": "BP302T",
+              "name": "Environmental Sciences (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Environmental Pollution"
+                  ],
+                  "page": 117
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmaceutical Waste and Effluent Management"
+                  ],
+                  "page": 117
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Environmental Impact of the Pharmaceutical Industry"
+                  ],
+                  "page": 117
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Sustainability in the Pharmaceutical Sector"
+                  ],
+                  "page": 117
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Government Policies, Compliance, and Practical Exposure"
+                  ],
+                  "page": 117
+                }
+              ],
+              "page": 116
+            },
+            {
+              "code": "BP303T",
+              "name": "Ethics and Universal Human Values (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Value Education"
+                  ],
+                  "page": 118
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Self-Exploration and Human Aspirations"
+                  ],
+                  "page": 119
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Harmony in the Human Being"
+                  ],
+                  "page": 119
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Harmony in the Individual and Society"
+                  ],
+                  "page": 119
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Harmony in Society and Nature"
+                  ],
+                  "page": 119
+                }
+              ],
+              "page": 118
+            },
+            {
+              "code": "BP304T",
+              "name": "General Pharmacology (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Pharmacology"
+                  ],
+                  "page": 121
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmacokinetics"
+                  ],
+                  "page": 121
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Pharmacodynamics"
+                  ],
+                  "page": 121
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Overview of drug discovery and evaluation of new drug"
+                  ],
+                  "page": 121
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Toxicology"
+                  ],
+                  "page": 122
+                }
+              ],
+              "page": 120
+            },
+            {
+              "code": "BP305T",
+              "name": "Heterocyclic Compounds and Stereo Chemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Chemistry of Carboxylic acids, Phenols, Amines and Polynuclear"
+                  ],
+                  "page": 124
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Optical isomerism"
+                  ],
+                  "page": 124
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Geometrical isomerism"
+                  ],
+                  "page": 125
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Chemistry of five membered heterocycles"
+                  ],
+                  "page": 125
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Chemistry of other heterocycles"
+                  ],
+                  "page": 125
+                }
+              ],
+              "page": 123
+            },
+            {
+              "code": "BP306T",
+              "name": "Pharmaceutical Dosage Forms I (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals of Dosage Form Development:"
+                  ],
+                  "page": 127
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Compressed Solids:"
+                  ],
+                  "page": 127
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Finely Divided and Filled Solids:"
+                  ],
+                  "page": 127
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Modified-Release Solids:"
+                  ],
+                  "page": 127
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Microencapsulation:"
+                  ],
+                  "page": 127
+                }
+              ],
+              "page": 126
+            },
+            {
+              "code": "BP307T",
+              "name": "Pharmaceutical Engineering (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Unit operations associated with solids"
+                  ],
+                  "page": 130
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Unit operations associated with liquids"
+                  ],
+                  "page": 130
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Unit operations associated with heat transfer"
+                  ],
+                  "page": 130
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Materials and material handling"
+                  ],
+                  "page": 130
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Flow of fluids"
+                  ],
+                  "page": 130
+                }
+              ],
+              "page": 129
+            },
+            {
+              "code": "BP308T",
+              "name": "Pharmaceutical Microbiology (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction and role of microorganisms in pharmaceutical"
+                  ],
+                  "page": 132
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Evaluation of microbiological contamination"
+                  ],
+                  "page": 132
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Microbial control and evaluation"
+                  ],
+                  "page": 132
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Sterilization procedures, assurance and evaluation"
+                  ],
+                  "page": 132
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Microbiological quality control"
+                  ],
+                  "page": 132
+                }
+              ],
+              "page": 131
+            },
+            {
+              "code": "BP309P",
+              "name": "General Pharmacology (Practical)",
+              "units": [],
+              "page": 134
+            },
+            {
+              "code": "BP310P",
+              "name": "Heterocyclic Compounds and Stereo Chemistry (Practical)",
+              "units": [],
+              "page": 137
+            },
+            {
+              "code": "BP311P",
+              "name": "Pharmaceutical Dosage Forms I (Practical)",
+              "units": [],
+              "page": 139
+            },
+            {
+              "code": "BP312P AEC1",
+              "name": "Nutraceuticals and Functional Foods (Practical) (elective option)",
+              "units": [],
+              "page": 278
+            },
+            {
+              "code": "BP312P AEC2",
+              "name": "Food Analysis (Practical) (elective option)",
+              "units": [],
+              "page": 280
+            },
+            {
+              "code": "BP312P AEC3",
+              "name": "Yoga and Life Sciences (Practical) (elective option)",
+              "units": [],
+              "page": 282
+            }
+          ]
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            {
+              "code": "BP401T",
+              "name": "Herbal Drug Technology (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Plant Tissue Culture and Standardized Extracts:"
+                  ],
+                  "page": 144
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Herbal Formulations, Excipients and Cosmetics:"
+                  ],
+                  "page": 144
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Quality Control and Standardisation of Herbal Medicines:"
+                  ],
+                  "page": 145
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Herb–Drug / Food / Herb Interactions:"
+                  ],
+                  "page": 145
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory Requirements of Herbal Drugs and Botanicals:"
+                  ],
+                  "page": 145
+                }
+              ],
+              "page": 143
+            },
+            {
+              "code": "BP402T",
+              "name": "Medicinal Chemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals of Medicinal Chemistry"
+                  ],
+                  "page": 147
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Drugs Acting on the Autonomic Nervous System"
+                  ],
+                  "page": 147
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Drugs Acting on the Cardiovascular System"
+                  ],
+                  "page": 147
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Drugs acting on blood and Renal System"
+                  ],
+                  "page": 148
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Autacoids and related drugs"
+                  ],
+                  "page": 148
+                }
+              ],
+              "page": 146
+            },
+            {
+              "code": "BP403T",
+              "name": "Pharmaceutical Biotechnology (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Pharmaceutical Biotechnology"
+                  ],
+                  "page": 149
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Genetic Engineering and Recombinant DNA Technology"
+                  ],
+                  "page": 150
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Microbial Biotransformation and Fermentation Technology"
+                  ],
+                  "page": 150
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Gene Therapy, Genomics and Personalized Medicine"
+                  ],
+                  "page": 150
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Immunology, Vaccines and Sera"
+                  ],
+                  "page": 150
+                }
+              ],
+              "page": 149
+            },
+            {
+              "code": "BP404T",
+              "name": "Social Pharmacy and Public Health (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Social Pharmacy and Public Health"
+                  ],
+                  "page": 151
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Health Systems, Policy, and Pharmacoepidemiology"
+                  ],
+                  "page": 152
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Preventive Healthcare, Health Promotion, and Communicable"
+                  ],
+                  "page": 152
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Non-Communicable Diseases, Nutrition, Mental Health, and National"
+                  ],
+                  "page": 152
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Pharmacoeconomics, Rational Use of Medicines, Professional Roles,"
+                  ],
+                  "page": 153
+                }
+              ],
+              "page": 151
+            },
+            {
+              "code": "BP405T",
+              "name": "Systemic Pharmacology I (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Pharmacology of drugs acting on the peripheral nervous system"
+                  ],
+                  "page": 155
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmacology of drugs acting on the cardiovascular system"
+                  ],
+                  "page": 155
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Pharmacology of drugs acting on blood and kidney"
+                  ],
+                  "page": 155
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Pharmacology of autacoids and related drugs"
+                  ],
+                  "page": 155
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "i) Pharmacology of Drugs acting on respiratory system"
+                  ],
+                  "page": 155
+                }
+              ],
+              "page": 154
+            },
+            {
+              "code": "BP406P",
+              "name": "Herbal Drug Technology (Practical)",
+              "units": [],
+              "page": 157
+            },
+            {
+              "code": "BP407P",
+              "name": "Medicinal Chemistry (Practical)",
+              "units": [],
+              "page": 159
+            },
+            {
+              "code": "BP408P",
+              "name": "Pharmaceutical Biotechnology (Practical)",
+              "units": [],
+              "page": 161
+            },
+            {
+              "code": "BP409P",
+              "name": "Social Pharmacy and Public Health (Practical)",
+              "units": [],
+              "page": 163
+            },
+            {
+              "code": "BP410P",
+              "name": "Systemic Pharmacology I (Practical)",
+              "units": [],
+              "page": 165
+            },
+            {
+              "code": "BP411I",
+              "name": "Internship",
+              "units": [],
+              "page": 167
+            }
+          ]
+        },
+        {
+          "semester": 5,
+          "subjects": [
+            {
+              "code": "BP501T",
+              "name": "Biomedicinal Chemistry (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Drugs Acting on the Central Nervous System"
+                  ],
+                  "page": 170
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Anti-Infective Chemotherapeutic Agents"
+                  ],
+                  "page": 170
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Antibiotics and Sulfa Drugs"
+                  ],
+                  "page": 171
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Antineoplastic Agents"
+                  ],
+                  "page": 171
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Endocrine Drugs, Antidiabetic Agents and Narcotic Analgesics"
+                  ],
+                  "page": 171
+                }
+              ],
+              "page": 169
+            },
+            {
+              "code": "BP502T",
+              "name": "Industrial Pharmacognosy (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "General Introduction to Herbal Industries, institutions and trade"
+                  ],
+                  "page": 174
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Commercial Production and Standardization of botanicals"
+                  ],
+                  "page": 174
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Modern methods of analysis of Plants and Plant-based"
+                  ],
+                  "page": 174
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Isolation, Characterization, Commercial Production and"
+                  ],
+                  "page": 174
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "International Regulatory Perspectives"
+                  ],
+                  "page": 174
+                }
+              ],
+              "page": 173
+            },
+            {
+              "code": "BP503T",
+              "name": "Innovation and Startup Ecosystem (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Unit I: Introduction to Innovation and"
+                  ],
+                  "page": 177
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Unit II: Ideation and Opportunity Identification"
+                  ],
+                  "page": 177
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Unit III: Building a Minimum Viable Product"
+                  ],
+                  "page": 178
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Unit IV: Business Models and Startup Operations"
+                  ],
+                  "page": 178
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Unit V: Scaling, Ecosystem Engagement, and"
+                  ],
+                  "page": 179
+                }
+              ],
+              "page": 176
+            },
+            {
+              "code": "BP504T",
+              "name": "Pharmaceutical Dosage Forms II (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Monophasic Liquids & Pressurised Dosage Forms"
+                  ],
+                  "page": 182
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Biphasic Liquids - Suspensions"
+                  ],
+                  "page": 182
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Biphasic Liquids - Emulsions"
+                  ],
+                  "page": 182
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Pressurized dosage forms (Aerosols/MDIs)"
+                  ],
+                  "page": 182
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Semisolid Dosage Form"
+                  ],
+                  "page": 182
+                }
+              ],
+              "page": 181
+            },
+            {
+              "code": "BP505T",
+              "name": "Pharmaceutical Quality Assurance (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Quality Assurance and Quality Management Systems"
+                  ],
+                  "page": 184
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Organization, Personnel, Premises, and Materials Management"
+                  ],
+                  "page": 185
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Quality Control and Good Laboratory Practices"
+                  ],
+                  "page": 185
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Documentation, Complaints, and Product Recall"
+                  ],
+                  "page": 185
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Calibration and Validation"
+                  ],
+                  "page": 185
+                }
+              ],
+              "page": 184
+            },
+            {
+              "code": "BP506T",
+              "name": "Systemic Pharmacology II (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Pharmacology of Drugs Acting on Central Nervous System"
+                  ],
+                  "page": 187
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmacology of Drugs Used in Psychiatry"
+                  ],
+                  "page": 187
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Chemotherapy"
+                  ],
+                  "page": 187
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Pharmacology of Drugs Acting on Endocrine System"
+                  ],
+                  "page": 188
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Drugs Acting on Gastrointestinal Tract"
+                  ],
+                  "page": 188
+                }
+              ],
+              "page": 186
+            },
+            {
+              "code": "BP507P",
+              "name": "Biomedicinal Chemistry (Practical)",
+              "units": [],
+              "page": 189
+            },
+            {
+              "code": "BP508P",
+              "name": "Industrial Pharmacognosy (Practical)",
+              "units": [],
+              "page": 191
+            },
+            {
+              "code": "BP509P",
+              "name": "Pharmaceutical Dosage Forms II (Practical)",
+              "units": [],
+              "page": 193
+            },
+            {
+              "code": "BP510P",
+              "name": "SYSTEMIC PHARMACOLOGY II (Practical)",
+              "units": [],
+              "page": 195
+            }
+          ]
+        },
+        {
+          "semester": 6,
+          "subjects": [
+            {
+              "code": "BP601T",
+              "name": "Advanced Pharmacognosy (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Reverse Pharmacology and Integrative Approaches"
+                  ],
+                  "page": 200
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Metabolomics and Systems Biology"
+                  ],
+                  "page": 200
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Modern Techniques in Natural Product Discovery"
+                  ],
+                  "page": 200
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Validation and Development of Herbal Leads"
+                  ],
+                  "page": 200
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Patenting of Natural Products"
+                  ],
+                  "page": 200
+                }
+              ],
+              "page": 199
+            },
+            {
+              "code": "BP602T",
+              "name": "Biopharmaceutics and Pharmacokinetics (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Biopharmaceutics and pharmacokinetics:"
+                  ],
+                  "page": 203
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Elimination (Metabolism and Elimination): Drug metabolism and basic"
+                  ],
+                  "page": 203
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Pharmacokinetic Models: Compartment Models: Definition, Basis of"
+                  ],
+                  "page": 203
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Multicompartment models: Multiple dosage regimen: dosing interval, drug"
+                  ],
+                  "page": 203
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Nonlinear Pharmacokinetics: Introduction, Reasons for Non-linearity,"
+                  ],
+                  "page": 203
+                }
+              ],
+              "page": 202
+            },
+            {
+              "code": "BP603T",
+              "name": "Intellectual Property Rights (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Intellectual Property"
+                  ],
+                  "page": 206
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Patents – Fundamentals and Process"
+                  ],
+                  "page": 206
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Patent Laws and Acts"
+                  ],
+                  "page": 206
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Other Forms of Intellectual Property"
+                  ],
+                  "page": 206
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "IPR Management and Commercialization"
+                  ],
+                  "page": 206
+                }
+              ],
+              "page": 205
+            },
+            {
+              "code": "BP604T",
+              "name": "AI applications in Pharmaceutical Sciences (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "AI in Natural Products & Pharmacognostic Data Modeling"
+                  ],
+                  "page": 207
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "AI in Medicinal & Pharmaceutical Chemistry"
+                  ],
+                  "page": 208
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "AI in Drug Product Design & Performance Prediction"
+                  ],
+                  "page": 208
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "AI in Process Monitoring & Production Systems"
+                  ],
+                  "page": 208
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "AI in Pharmaceutical Analysis & Chemometrics"
+                  ],
+                  "page": 209
+                }
+              ],
+              "page": 207
+            },
+            {
+              "code": "BP605T",
+              "name": "Pharmaceutical Analysis (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Electrochemical Methods of analysis"
+                  ],
+                  "page": 210
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Spectroscopy"
+                  ],
+                  "page": 211
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Fluorometric Analysis"
+                  ],
+                  "page": 211
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Introduction to Chromatographic Techniques"
+                  ],
+                  "page": 211
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "1. Gas chromatography: Introduction, theory, instrumentation,"
+                  ],
+                  "page": 211
+                }
+              ],
+              "page": 210
+            },
+            {
+              "code": "BP606T",
+              "name": "Pharmaceutical Jurisprudence (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Drugs and Cosmetics Act, 1940 and its rules 1945:"
+                  ],
+                  "page": 214
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Drugs and Cosmetics Act, 1940 and its rules 1945."
+                  ],
+                  "page": 214
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Pharmacy Act –1948: Objectives, Definitions, Pharmacy"
+                  ],
+                  "page": 214
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Study of Salient Features of Drugs and Magic Remedies Act"
+                  ],
+                  "page": 214
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Pharmaceutical Legislations – A brief review, Introduction,"
+                  ],
+                  "page": 215
+                }
+              ],
+              "page": 213
+            },
+            {
+              "code": "BP607T AEC1",
+              "name": "Green Chemistry (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Green Chemistry in Pharmacy"
+                  ],
+                  "page": 285
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Environmental Aspects and Metrics in Green Pharmacy"
+                  ],
+                  "page": 285
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Green Techniques in Pharmaceutical Synthesis – I"
+                  ],
+                  "page": 285
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Green Techniques in Pharmaceutical Synthesis – II"
+                  ],
+                  "page": 285
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Green Chemistry in Industrial and Regulatory Aspects"
+                  ],
+                  "page": 285
+                }
+              ],
+              "page": 284
+            },
+            {
+              "code": "BP607T AEC2",
+              "name": "Materiovigilance and Hemovigilance (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Vigilance Systems"
+                  ],
+                  "page": 287
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Materiovigilance – Principles and Practices"
+                  ],
+                  "page": 287
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Hemovigilance – Principles and Practices"
+                  ],
+                  "page": 287
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Global Regulations, Risk Assessment & Root Cause Analysis"
+                  ],
+                  "page": 287
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Reporting Systems, Quality Assurance, and Professional Role"
+                  ],
+                  "page": 288
+                }
+              ],
+              "page": 286
+            },
+            {
+              "code": "BP607T AEC3",
+              "name": "Scientific Writing (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Scientific Writing"
+                  ],
+                  "page": 289
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Writing Literature Reviews and Scientific Papers"
+                  ],
+                  "page": 289
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Communicating Results and Data"
+                  ],
+                  "page": 290
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Scientific Citation and Referencing"
+                  ],
+                  "page": 290
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Ethical Issues in Scientific Writing and Peer Review and Revision"
+                  ],
+                  "page": 290
+                }
+              ],
+              "page": 289
+            },
+            {
+              "code": "BP607T AEC4",
+              "name": "Drug Store and Business Management (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Trade and Industry"
+                  ],
+                  "page": 291
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Drug Store Management"
+                  ],
+                  "page": 291
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Inventory Control and Sales Promotion"
+                  ],
+                  "page": 292
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Financial Management and Bookkeeping"
+                  ],
+                  "page": 292
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Pharmaceutical Marketing and Entrepreneurships"
+                  ],
+                  "page": 292
+                }
+              ],
+              "page": 291
+            },
+            {
+              "code": "BP607T AEC5",
+              "name": "Career Building in Cultivation of Medicinal Plants (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction and Industry Overview"
+                  ],
+                  "page": 293
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Key Medicinal Plants and Cultivation Basics"
+                  ],
+                  "page": 294
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Organic Farming and Market Linkages"
+                  ],
+                  "page": 294
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Policy, Entrepreneurship and Digital Tools"
+                  ],
+                  "page": 294
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Practical Exposure and Project Presentation"
+                  ],
+                  "page": 294
+                }
+              ],
+              "page": 293
+            },
+            {
+              "code": "BP607T AEC6",
+              "name": "Active Pharmaceutical Ingredients and Excipient Sciences (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to APIs and Excipients"
+                  ],
+                  "page": 295
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Methodologies for Selection and Pre-formulation"
+                  ],
+                  "page": 296
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Manufacturing Protocols"
+                  ],
+                  "page": 296
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Quality Control and Stability Protocols"
+                  ],
+                  "page": 296
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory Compliance and Industry Practices"
+                  ],
+                  "page": 296
+                }
+              ],
+              "page": 295
+            },
+            {
+              "code": "BP608P",
+              "name": "Biopharmaceutics and Pharmacokinetics (Practical)",
+              "units": [],
+              "page": 217
+            },
+            {
+              "code": "BP609P",
+              "name": "Pharmaceutical Analysis (Practical)",
+              "units": [],
+              "page": 219
+            },
+            {
+              "code": "BP610P SEC1",
+              "name": "Computer Aided Drug Design (Practical) (elective option)",
+              "units": [],
+              "page": 297
+            },
+            {
+              "code": "BP610P SEC2",
+              "name": "Analytical Method Development and Validation (Practical) (elective option)",
+              "units": [],
+              "page": 300
+            },
+            {
+              "code": "BP610P SEC3",
+              "name": "Principles of Preclinical Studies (Practical) (elective option)",
+              "units": [],
+              "page": 302
+            },
+            {
+              "code": "BP611P VAC1",
+              "name": "Professional Skills (Practical) (elective option)",
+              "units": [],
+              "page": 304
+            },
+            {
+              "code": "BP611P VAC2",
+              "name": "Process Analytical Technology (PAT) and QbD in Formulation Science (Practical) (elective option)",
+              "units": [],
+              "page": 306
+            },
+            {
+              "code": "BP612I",
+              "name": "Internship",
+              "units": [],
+              "page": 222
+            }
+          ]
+        },
+        {
+          "semester": 7,
+          "subjects": [
+            {
+              "code": "BP701T",
+              "name": "Biostatistics and Research Methodology (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Basic concepts of biostatistics"
+                  ],
+                  "page": 225
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Probability and probability distributions"
+                  ],
+                  "page": 225
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Correlation and regression analysis"
+                  ],
+                  "page": 226
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Inferential statistics"
+                  ],
+                  "page": 226
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Research methodology"
+                  ],
+                  "page": 226
+                }
+              ],
+              "page": 224
+            },
+            {
+              "code": "BP702T",
+              "name": "Cosmetics and Cosmeceuticals (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Cosmetics and cosmeceuticals, Classification of Cosmetics (Cosmetics"
+                  ],
+                  "page": 229
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Common skin problems (Dry Skin, Oily skin, Pimples and acne,"
+                  ],
+                  "page": 229
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Common Hair problems, Hair Cosmetics and cosmeceuticals:"
+                  ],
+                  "page": 229
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Various problems of oral cavity, Oral Cosmetics, and"
+                  ],
+                  "page": 229
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Role of Regulatory authorities for Cosmetics and cosmeceuticals"
+                  ],
+                  "page": 229
+                }
+              ],
+              "page": 228
+            },
+            {
+              "code": "BP703T",
+              "name": "AI in Clinical applications (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "AI in Pharmacokinetics & Dose Optimization"
+                  ],
+                  "page": 231
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "AI in Drug Safety & Pharmacovigilance"
+                  ],
+                  "page": 231
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "AI in Personalized Medicine & Risk Stratification"
+                  ],
+                  "page": 231
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "AI in Clinical Decision Support & Real-World Data"
+                  ],
+                  "page": 231
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Guided Supervised Learning Project – Pharmaceutical and"
+                  ],
+                  "page": 232
+                }
+              ],
+              "page": 230
+            },
+            {
+              "code": "BP704T",
+              "name": "Modern Analytical Techniques (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "1. Nuclear Magnetic Resonance Spectroscopy:"
+                  ],
+                  "page": 233
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "1. X-Ray Diffraction Methods:"
+                  ],
+                  "page": 234
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "1. UPLC and Nano LC: Principle, advantages over LC and"
+                  ],
+                  "page": 234
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "1. Green Analytical Chemistry:"
+                  ],
+                  "page": 234
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "1. Microscopy-Based Analytical Techniques:"
+                  ],
+                  "page": 234
+                }
+              ],
+              "page": 233
+            },
+            {
+              "code": "BP705T",
+              "name": "Pharmacovigilance (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals of Pharmacovigilance"
+                  ],
+                  "page": 236
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmacovigilance Systems and Regulatory Framework"
+                  ],
+                  "page": 236
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Adverse Drug Reactions (ADRs)"
+                  ],
+                  "page": 236
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Immunovigilance and Other Disciplines of Pharmacovigilance"
+                  ],
+                  "page": 236
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Risk Communication, Evaluation, Management, and ICH"
+                  ],
+                  "page": 236
+                }
+              ],
+              "page": 235
+            },
+            {
+              "code": "BP706T",
+              "name": "Pharmacy Practice (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Pharmacy Practice"
+                  ],
+                  "page": 239
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Hospital and Community Pharmacy"
+                  ],
+                  "page": 239
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Clinical Pharmacy Services"
+                  ],
+                  "page": 240
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Patient-Oriented Services"
+                  ],
+                  "page": 240
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Prescribing Guidelines, Essential Drug Concept and Rational Drug"
+                  ],
+                  "page": 240
+                }
+              ],
+              "page": 238
+            },
+            {
+              "code": "BP707T",
+              "name": "Regulatory Affairs (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals of Regulatory Affairs"
+                  ],
+                  "page": 243
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Regulatory Requirements in Drug Development"
+                  ],
+                  "page": 243
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Indian Regulatory Framework and Approval Process"
+                  ],
+                  "page": 243
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "International Regulatory Systems & Global Drug Registration:"
+                  ],
+                  "page": 243
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Clinical Trials, Ethics, and Post-Marketing Surveillance:"
+                  ],
+                  "page": 244
+                }
+              ],
+              "page": 242
+            },
+            {
+              "code": "BP708T AEC1",
+              "name": "cGMP (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Standard Operating Procedures (SOP), Systems for Training &"
+                  ],
+                  "page": 309
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "A comprehensive review of cGMP and various important FDA"
+                  ],
+                  "page": 309
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Important Quality Assurance and cGMP systems adopted in"
+                  ],
+                  "page": 309
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Handling of Customer Complaints"
+                  ],
+                  "page": 309
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory Audits"
+                  ],
+                  "page": 309
+                }
+              ],
+              "page": 308
+            },
+            {
+              "code": "BP708T AEC2",
+              "name": "Pharmaceutical Automation (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Automation in Pharmaceuticals"
+                  ],
+                  "page": 311
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Automated Manufacturing Systems"
+                  ],
+                  "page": 311
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Process Control and Instrumentation"
+                  ],
+                  "page": 311
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Quality Control and Laboratory Automation"
+                  ],
+                  "page": 311
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory Aspects and Emerging Trends"
+                  ],
+                  "page": 311
+                }
+              ],
+              "page": 310
+            },
+            {
+              "code": "BP708T AEC3",
+              "name": "Modern Techniques in Cellular Biology (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "CRISPR & Genome Editing"
+                  ],
+                  "page": 313
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Flow Cytometry & Cell Sorting"
+                  ],
+                  "page": 314
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Live-Cell Imaging"
+                  ],
+                  "page": 314
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Single-Cell RNA-Seq & Multi-Omics"
+                  ],
+                  "page": 314
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Advanced Fluorescence & Super-Resolution Microscopy"
+                  ],
+                  "page": 314
+                }
+              ],
+              "page": 313
+            },
+            {
+              "code": "BP708T AEC4",
+              "name": "Medical Devices (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Medical Devices:"
+                  ],
+                  "page": 316
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Medical Device Design, Biomaterials and Biocompatibility:"
+                  ],
+                  "page": 316
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Manufacturing and Quality Systems: (based on ISO 13485 Fifth Sch of"
+                  ],
+                  "page": 316
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Regulatory Affairs, Regulatory strategies for global market access"
+                  ],
+                  "page": 316
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Biomedical Engineering; Instrumentation: Emerging Technologies"
+                  ],
+                  "page": 316
+                }
+              ],
+              "page": 315
+            },
+            {
+              "code": "BP708T AEC5",
+              "name": "Transformation of Food Waste into Medicinal Products (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Food Waste"
+                  ],
+                  "page": 319
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Sustainable Management of Food Waste"
+                  ],
+                  "page": 319
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Byproducts from Food Waste"
+                  ],
+                  "page": 319
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Bioactive Compounds from Food Waste"
+                  ],
+                  "page": 319
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Role of AI in Food waste management"
+                  ],
+                  "page": 319
+                }
+              ],
+              "page": 318
+            },
+            {
+              "code": "BP708T AEC6",
+              "name": "Bio-similars, Vaccines and Macromolecule Sciences (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Biosimilars, Vaccines and Macromolecules"
+                  ],
+                  "page": 320
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Characterization Methodologies"
+                  ],
+                  "page": 321
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Manufacturing Protocols"
+                  ],
+                  "page": 321
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Quality Control and Stability Protocols"
+                  ],
+                  "page": 321
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory Compliances and Case Studies"
+                  ],
+                  "page": 321
+                }
+              ],
+              "page": 320
+            },
+            {
+              "code": "BP708T AEC7",
+              "name": "Precision Medicine (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Precision Medicine and Its Relevance to Pharmacy"
+                  ],
+                  "page": 323
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmacogenomics in Drug Response and Safety"
+                  ],
+                  "page": 323
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Biomarkers, Targeted Therapy, and Companion Diagnostics"
+                  ],
+                  "page": 323
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Technology, AI, and Big Data in Precision Medicine"
+                  ],
+                  "page": 323
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory, Ethical, and Clinical Implementation"
+                  ],
+                  "page": 323
+                }
+              ],
+              "page": 322
+            },
+            {
+              "code": "BP709P",
+              "name": "Modern Analytical Techniques (Practical)",
+              "units": [],
+              "page": 246
+            },
+            {
+              "code": "BP710RP",
+              "name": "Research Project",
+              "units": [],
+              "page": 248
+            }
+          ]
+        },
+        {
+          "semester": 8,
+          "subjects": [
+            {
+              "code": "BP801T",
+              "name": "Ethical Considerations and Translational Applications of AI in Pharmacy (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "AI Lifecycle, Validation & Model Auditing"
+                  ],
+                  "page": 251
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Regulatory Framework & Explainable AI"
+                  ],
+                  "page": 251
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "AI in in Pharmacy Automation & Supply Chain"
+                  ],
+                  "page": 251
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "AI in in Public Health & Real-World Data Analytics"
+                  ],
+                  "page": 251
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Guided Project - Translational AI in Pharmacy"
+                  ],
+                  "page": 252
+                }
+              ],
+              "page": 250
+            },
+            {
+              "code": "BP802T",
+              "name": "Clinical Pharmacotherapeutics (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Ischemic Heart Disease"
+                  ],
+                  "page": 253
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Respiratory System: Asthma, COPD"
+                  ],
+                  "page": 254
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Renal System: acute renal failure, chronic renal failure, renal"
+                  ],
+                  "page": 254
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Endocrine System: diabetes, thyroid disorders"
+                  ],
+                  "page": 254
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Nervous System: epilepsy, stroke, parkinsonism"
+                  ],
+                  "page": 254
+                },
+                {
+                  "label": "Unit VI",
+                  "topics": [
+                    "Gastrointestinal System: peptic ulcer disease, GERD"
+                  ],
+                  "page": 254
+                }
+              ],
+              "page": 253
+            },
+            {
+              "code": "BP803T",
+              "name": "Industrial Pharmacy and Facility Design (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Regulatory guidelines for formulation Development:"
+                  ],
+                  "page": 256
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Technology development and transfer:"
+                  ],
+                  "page": 256
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Facility Considerations: Non sterile"
+                  ],
+                  "page": 256
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Facility considerations: Sterile"
+                  ],
+                  "page": 256
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Advances in facility design"
+                  ],
+                  "page": 256
+                }
+              ],
+              "page": 255
+            },
+            {
+              "code": "BP804T",
+              "name": "Pharmaceutical Management (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Pharmaceutical Management"
+                  ],
+                  "page": 259
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Marketing Management in Pharmaceuticals"
+                  ],
+                  "page": 259
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Pharmaceutical Product Management"
+                  ],
+                  "page": 259
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Financial planning and Human Resource Management"
+                  ],
+                  "page": 259
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Operations & Supply Chain Management in Pharmaceuticals"
+                  ],
+                  "page": 259
+                }
+              ],
+              "page": 258
+            },
+            {
+              "code": "BP805T",
+              "name": "Sterile Dosage Form and Novel Drug Delivery System (Theory)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Fundamentals, Polymers & Materials for NDDS"
+                  ],
+                  "page": 261
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Oral and Mucosal Delivery Systems"
+                  ],
+                  "page": 261
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Transdermal NDDS"
+                  ],
+                  "page": 261
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Evaluation, Quality, and Translation"
+                  ],
+                  "page": 261
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "a. Sterile Dosage Forms (Parenteral & Ophthalmic)"
+                  ],
+                  "page": 262
+                }
+              ],
+              "page": 260
+            },
+            {
+              "code": "BP806T AEC1",
+              "name": "Pharmaceutical Packaging (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "General Information on Packaging"
+                  ],
+                  "page": 324
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmaceutical Packaging – Design and Development"
+                  ],
+                  "page": 325
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Formulation Packaging Interaction"
+                  ],
+                  "page": 325
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Quality Assurance, Control and Regulatory Aspects"
+                  ],
+                  "page": 325
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Advances in Pharmaceutical Packaging"
+                  ],
+                  "page": 325
+                }
+              ],
+              "page": 324
+            },
+            {
+              "code": "BP806T AEC2",
+              "name": "Supply Chain Management (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Supply Chain Management"
+                  ],
+                  "page": 327
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Procurement and Supplier Management"
+                  ],
+                  "page": 328
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Logistics and Distribution Management"
+                  ],
+                  "page": 328
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Technology and Innovation in SCM"
+                  ],
+                  "page": 328
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Sustainability and Risk Management in SCM"
+                  ],
+                  "page": 328
+                }
+              ],
+              "page": 327
+            },
+            {
+              "code": "BP806T AEC3",
+              "name": "Industrial Safety and Waste Management (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Industrial Safety"
+                  ],
+                  "page": 330
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Risk Assessment and Hazard Management"
+                  ],
+                  "page": 331
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Waste Management – Fundamentals"
+                  ],
+                  "page": 331
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Waste Treatment Technologies"
+                  ],
+                  "page": 331
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Regulatory and Sustainable Practices"
+                  ],
+                  "page": 331
+                }
+              ],
+              "page": 330
+            },
+            {
+              "code": "BP806T AEC4",
+              "name": "Traditional Healing Practices of India (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to Traditional Medicine, Definition and scope of traditional"
+                  ],
+                  "page": 333
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Basic principles: Ayurveda, Panchamahabhuta, Tridosha, Dhatu, Mala"
+                  ],
+                  "page": 333
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Siddha and Unani Systems: Siddha: Origin, principles, and therapeutic"
+                  ],
+                  "page": 333
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Folk and Tribal Healing Practices: Holistic approach to the traditional"
+                  ],
+                  "page": 333
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Spiritual and Religious Healing: Role of Yoga, Pranayama, and"
+                  ],
+                  "page": 333
+                }
+              ],
+              "page": 332
+            },
+            {
+              "code": "BP806T AEC5",
+              "name": "Futuristic Pharma Through Augmented Reality and Virtual Reality (AR/VR): Pharma 4.0 (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to AR/VR and Tools"
+                  ],
+                  "page": 335
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "AR/VR in Pharmaceutical Education and Training"
+                  ],
+                  "page": 336
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "AR/VR in Manufacturing and Pharma 4.0"
+                  ],
+                  "page": 336
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "AR/VR for Patient-Centric Applications"
+                  ],
+                  "page": 336
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Project-Based Integration and Evaluation"
+                  ],
+                  "page": 336
+                }
+              ],
+              "page": 335
+            },
+            {
+              "code": "BP806T AEC6",
+              "name": "Herbal Cosmetics for Industry Perspectives (Theory) (elective option)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Introduction to the requirements for an herbal cosmetics industry"
+                  ],
+                  "page": 339
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Fundamentals of Entrepreneurship"
+                  ],
+                  "page": 339
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Financial Management and Marketing Strategies"
+                  ],
+                  "page": 339
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Legal and Regulatory Framework"
+                  ],
+                  "page": 339
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Quality and safety evaluation of herbal cosmetics"
+                  ],
+                  "page": 339
+                }
+              ],
+              "page": 338
+            },
+            {
+              "code": "BP807P",
+              "name": "Pharmaceutical Marketing Skills (Practical)",
+              "units": [],
+              "page": 264
+            },
+            {
+              "code": "BP808P",
+              "name": "Sterile Dosage Form and Novel Drug Delivery System (Practical)",
+              "units": [],
+              "page": 266
+            },
+            {
+              "code": "BP809P VAC1",
+              "name": "Cleaning Validation (Practical) (elective option)",
+              "units": [],
+              "page": 341
+            },
+            {
+              "code": "BP809P VAC2",
+              "name": "Basic Training in Aseptic Handling Techniques (Practical) (elective option)",
+              "units": [],
+              "page": 343
+            },
+            {
+              "code": "BP809P VAC3",
+              "name": "Impurity Profiling (Practical) (elective option)",
+              "units": [],
+              "page": 345
+            },
+            {
+              "code": "BP810RP",
+              "name": "Research Project",
+              "units": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pci-2016",
+      "source": "pci-2016",
+      "label": "PCI 2016–17 · CBCS curriculum",
+      "semesters": [
+        {
+          "semester": 1,
+          "subjects": [
+            {
+              "code": "BP101T",
+              "name": "Human Anatomy and Physiology I – Theory",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Organization of the body, cells and tissues"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Skin, skeleton, skeletal muscles and joints"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Blood, body fluids and the lymphatic system"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Peripheral nervous system and special senses"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Heart, circulation and blood pressure"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP102T",
+              "name": "Pharmaceutical Analysis I – Theory",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Standards, concentrations, analytical errors and impurities"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Acid–base and non-aqueous titrations"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Precipitation, complexometry and gravimetric analysis"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Oxidation–reduction titrations"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Electrochemical analysis"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP103T",
+              "name": "Pharmaceutics I – Theory",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Pharmacy history, dosage forms, prescriptions and posology"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Pharmaceutical calculations, powders and liquid dosage forms"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Monophasic and biphasic liquids"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Suppositories and pharmaceutical incompatibilities"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Semisolid dosage forms"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP104T",
+              "name": "Pharmaceutical Inorganic Chemistry – Theory",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Pharmacopoeias and sources of impurities"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Acids, bases, buffers and electrolytes"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Gastrointestinal agents"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Miscellaneous inorganic pharmaceutical compounds"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Radiopharmaceuticals"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP105T",
+              "name": "Communication skills – Theory",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Communication process and barriers"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Verbal and nonverbal communication styles"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Listening and written communication"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Interview skills and presentations"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Group discussion"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP106RBT",
+              "name": "Remedial Biology – Theory (conditional)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Classification of organisms and flowering plants"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Circulation, digestion and respiration"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Excretion and human physiology"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Plant nutrition and photosynthesis"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Plant growth, respiration and cells"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP106RMT",
+              "name": "Remedial Mathematics – Theory (conditional)",
+              "units": [
+                {
+                  "label": "Unit I",
+                  "topics": [
+                    "Partial fractions, logarithms, functions and limits"
+                  ]
+                },
+                {
+                  "label": "Unit II",
+                  "topics": [
+                    "Matrices and determinants"
+                  ]
+                },
+                {
+                  "label": "Unit III",
+                  "topics": [
+                    "Differentiation"
+                  ]
+                },
+                {
+                  "label": "Unit IV",
+                  "topics": [
+                    "Analytic geometry and integration"
+                  ]
+                },
+                {
+                  "label": "Unit V",
+                  "topics": [
+                    "Differential equations and Laplace transforms"
+                  ]
+                }
+              ]
+            },
+            {
+              "code": "BP107P",
+              "name": "Human Anatomy and Physiology – Practical",
+              "units": []
+            },
+            {
+              "code": "BP108P",
+              "name": "Pharmaceutical Analysis I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP109P",
+              "name": "Pharmaceutics I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP110P",
+              "name": "Pharmaceutical Inorganic Chemistry – Practical",
+              "units": []
+            },
+            {
+              "code": "BP111P",
+              "name": "Communication skills – Practical",
+              "units": []
+            },
+            {
+              "code": "BP112RBP",
+              "name": "Remedial Biology – Practical (conditional)",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            {
+              "code": "BP201T",
+              "name": "Human Anatomy and Physiology II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP202T",
+              "name": "Pharmaceutical Organic Chemistry I – Theory",
+              "units": []
+            },
+            {
+              "code": "BP203T",
+              "name": "Biochemistry – Theory",
+              "units": []
+            },
+            {
+              "code": "BP204T",
+              "name": "Pathophysiology – Theory",
+              "units": []
+            },
+            {
+              "code": "BP205T",
+              "name": "Computer Applications in Pharmacy – Theory",
+              "units": []
+            },
+            {
+              "code": "BP206T",
+              "name": "Environmental sciences – Theory",
+              "units": []
+            },
+            {
+              "code": "BP207P",
+              "name": "Human Anatomy and Physiology II –Practical",
+              "units": []
+            },
+            {
+              "code": "BP208P",
+              "name": "Pharmaceutical Organic Chemistry I– Practical",
+              "units": []
+            },
+            {
+              "code": "BP209P",
+              "name": "Biochemistry – Practical",
+              "units": []
+            },
+            {
+              "code": "BP210P",
+              "name": "Computer Applications in Pharmacy – Practical",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            {
+              "code": "BP301T",
+              "name": "Pharmaceutical Organic Chemistry II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP302T",
+              "name": "Physical Pharmaceutics I – Theory",
+              "units": []
+            },
+            {
+              "code": "BP303T",
+              "name": "Pharmaceutical Microbiology – Theory",
+              "units": []
+            },
+            {
+              "code": "BP304T",
+              "name": "Pharmaceutical Engineering – Theory",
+              "units": []
+            },
+            {
+              "code": "BP305P",
+              "name": "Pharmaceutical Organic Chemistry II – Practical",
+              "units": []
+            },
+            {
+              "code": "BP306P",
+              "name": "Physical Pharmaceutics I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP307P",
+              "name": "Pharmaceutical Microbiology – Practical",
+              "units": []
+            },
+            {
+              "code": "BP308P",
+              "name": "Pharmaceutical Engineering –Practical",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            {
+              "code": "BP401T",
+              "name": "Pharmaceutical Organic Chemistry III– Theory",
+              "units": []
+            },
+            {
+              "code": "BP402T",
+              "name": "Medicinal Chemistry I – Theory",
+              "units": []
+            },
+            {
+              "code": "BP403T",
+              "name": "Physical Pharmaceutics II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP404T",
+              "name": "Pharmacology I – Theory",
+              "units": []
+            },
+            {
+              "code": "BP405T",
+              "name": "Pharmacognosy and Phytochemistry I– Theory",
+              "units": []
+            },
+            {
+              "code": "BP406P",
+              "name": "Medicinal Chemistry I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP407P",
+              "name": "Physical Pharmaceutics II – Practical",
+              "units": []
+            },
+            {
+              "code": "BP408P",
+              "name": "Pharmacology I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP409P",
+              "name": "Pharmacognosy and Phytochemistry I – Practical",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 5,
+          "subjects": [
+            {
+              "code": "BP501T",
+              "name": "Medicinal Chemistry II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP502T",
+              "name": "Industrial Pharmacy I– Theory",
+              "units": []
+            },
+            {
+              "code": "BP503T",
+              "name": "Pharmacology II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP504T",
+              "name": "Pharmacognosy and Phytochemistry II– Theory",
+              "units": []
+            },
+            {
+              "code": "BP505T",
+              "name": "Pharmaceutical Jurisprudence – Theory",
+              "units": []
+            },
+            {
+              "code": "BP506P",
+              "name": "Industrial Pharmacy I – Practical",
+              "units": []
+            },
+            {
+              "code": "BP507P",
+              "name": "Pharmacology II – Practical",
+              "units": []
+            },
+            {
+              "code": "BP508P",
+              "name": "Pharmacognosy and Phytochemistry II – Practical",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 6,
+          "subjects": [
+            {
+              "code": "BP601T",
+              "name": "Medicinal Chemistry III – Theory",
+              "units": []
+            },
+            {
+              "code": "BP602T",
+              "name": "Pharmacology III – Theory",
+              "units": []
+            },
+            {
+              "code": "BP603T",
+              "name": "Herbal Drug Technology – Theory",
+              "units": []
+            },
+            {
+              "code": "BP604T",
+              "name": "Biopharmaceutics and Pharmacokinetics – Theory",
+              "units": []
+            },
+            {
+              "code": "BP605T",
+              "name": "Pharmaceutical Biotechnology – Theory",
+              "units": []
+            },
+            {
+              "code": "BP606T",
+              "name": "Quality Assurance –Theory",
+              "units": []
+            },
+            {
+              "code": "BP607P",
+              "name": "Medicinal chemistry III – Practical",
+              "units": []
+            },
+            {
+              "code": "BP608P",
+              "name": "Pharmacology III – Practical",
+              "units": []
+            },
+            {
+              "code": "BP609P",
+              "name": "Herbal Drug Technology – Practical",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 7,
+          "subjects": [
+            {
+              "code": "BP701T",
+              "name": "Instrumental Methods of Analysis – Theory",
+              "units": []
+            },
+            {
+              "code": "BP702T",
+              "name": "Industrial Pharmacy II – Theory",
+              "units": []
+            },
+            {
+              "code": "BP703T",
+              "name": "Pharmacy Practice – Theory",
+              "units": []
+            },
+            {
+              "code": "BP704T",
+              "name": "Novel Drug Delivery System – Theory",
+              "units": []
+            },
+            {
+              "code": "BP705P",
+              "name": "Instrumental Methods of Analysis – Practical",
+              "units": []
+            },
+            {
+              "code": "BP706PS",
+              "name": "Practice School",
+              "units": []
+            }
+          ]
+        },
+        {
+          "semester": 8,
+          "subjects": [
+            {
+              "code": "BP801T",
+              "name": "Biostatistics and Research Methodology",
+              "units": []
+            },
+            {
+              "code": "BP802T",
+              "name": "Social and Preventive Pharmacy",
+              "units": []
+            },
+            {
+              "code": "BP803ET",
+              "name": "Pharma Marketing Management (elective)",
+              "units": []
+            },
+            {
+              "code": "BP804ET",
+              "name": "Pharmaceutical Regulatory Science (elective)",
+              "units": []
+            },
+            {
+              "code": "BP805ET",
+              "name": "Pharmacovigilance (elective)",
+              "units": []
+            },
+            {
+              "code": "BP806ET",
+              "name": "Quality Control and Standardization of Herbals (elective)",
+              "units": []
+            },
+            {
+              "code": "BP807ET",
+              "name": "Computer Aided Drug Design (elective)",
+              "units": []
+            },
+            {
+              "code": "BP808ET",
+              "name": "Cell and Molecular Biology (elective)",
+              "units": []
+            },
+            {
+              "code": "BP809ET",
+              "name": "Cosmetic Science (elective)",
+              "units": []
+            },
+            {
+              "code": "BP810ET",
+              "name": "Experimental Pharmacology (elective)",
+              "units": []
+            },
+            {
+              "code": "BP811ET",
+              "name": "Advanced Instrumentation Techniques (elective)",
+              "units": []
+            },
+            {
+              "code": "BP812ET",
+              "name": "Dietary Supplements and Nutraceuticals (elective)",
+              "units": []
+            },
+            {
+              "code": "BP813PW",
+              "name": "Project Work",
+              "units": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

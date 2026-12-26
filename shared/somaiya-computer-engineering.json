@@ -1,0 +1,50 @@
+{
+  "institution": "K J Somaiya School of Engineering",
+  "campus": "Vidyavihar, Mumbai",
+  "collegeAliases": [
+    "KJSSE",
+    "KJSCE",
+    "K J Somaiya College of Engineering"
+  ],
+  "awardingInstitutions": [
+    "Somaiya Vidyavihar",
+    "Somaiya Vidyavihar University"
+  ],
+  "course": "Computer Engineering",
+  "courseAliases": [
+    "B.Tech Computer Engineering",
+    "BTech Computer Engineering",
+    "Bachelor of Technology in Computer Engineering"
+  ],
+  "scheme": "SVU R-2025",
+  "periods": 8,
+  "source": "https://kjsce.somaiya.edu/en/programme/bachelor-of-technology-computer-engineering/",
+  "verified": "2026-12-04",
+  "subjects": {
+    "1": [
+      "Applied Mathematics – I",
+      "Engineering Physics",
+      "Engineering Chemistry",
+      "Basic Electrical Engineering",
+      "Engineering Drawing",
+      "Biology for Engineers",
+      "Structured Programming Methodology",
+      "Applied Science Laboratory",
+      "Basic Electrical Engineering Laboratory",
+      "Engineering Drawing Laboratory",
+      "Maker Space Laboratory – I"
+    ],
+    "2": [
+      "Applied Mathematics – II",
+      "Program-Specific Science Course",
+      "Program-Specific Core Course",
+      "Environmental Science",
+      "Object-Oriented Programming Methodology",
+      "Presentation and Communication Skills",
+      "Program-Specific Science Course Laboratory",
+      "Program-Specific Core Course Laboratory",
+      "Maker Space Laboratory – II",
+      "Sports"
+    ]
+  }
+}

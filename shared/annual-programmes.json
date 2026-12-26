@@ -1,0 +1,79 @@
+[
+  {
+    "institution": "Indira Gandhi National Open University",
+    "institutionAlias": "IGNOU",
+    "name": "BTS · Bachelor of Arts (Tourism Studies)",
+    "code": "BTS",
+    "periods": 3,
+    "source": "https://www.ignou.ac.in/schools/programme/BTS",
+    "checked": "2026-12-04",
+    "subjects": [
+      [
+        "TS-1 · Foundation Course in Tourism",
+        "TS-2 · Tourism Development: Products, Operations and Case Studies"
+      ],
+      [
+        "TS-4 · Indian Culture: Perspective for Tourism",
+        "TS-5 · Ecology, Environment and Tourism"
+      ],
+      [
+        "TS-6 · Tourism Marketing",
+        "PTS-6 · Project on Tourism Marketing"
+      ]
+    ],
+    "editions": [
+      {
+        "id": "2020-01",
+        "title": "January 2020 admission prospectus",
+        "url": "https://igram.ignou.ac.in/Alerts/Common-Prospectus-Jan2020-E.pdf#page=45",
+        "additionalSubjects": [
+          [
+            "BSHF101 · Foundation Course in Humanities & Social Sciences"
+          ],
+          [
+            "FST 1 · Foundation Course in Science and Technology",
+            "PTS 4 · Project on Indian Culture: Perspective for Tourism",
+            "PTS 5 · Project on Ecology, Environment and Tourism"
+          ],
+          [
+            "TS-3 · Management in Tourism"
+          ]
+        ],
+        "reading": {
+          "year": 1,
+          "subject": "TS-1",
+          "title": "Block 1 · Tourism Phenomenon",
+          "publicationYear": 2017,
+          "units": [
+            {
+              "name": "Unit 1 · Understanding Tourism 1",
+              "url": "https://www.egyankosh.ac.in/handle/123456789/16584",
+              "topics": [
+                "Types and forms of tourism"
+              ]
+            },
+            {
+              "name": "Unit 2 · Understanding Tourism 2",
+              "url": "https://egyankosh.ac.in/handle/123456789/16585",
+              "topics": [
+                "Travel motivations",
+                "Special-interest and alternative tourism",
+                "Factors affecting travel decisions"
+              ]
+            },
+            {
+              "name": "Unit 3 · Historical Evolution and Development",
+              "url": "https://egyankosh.ac.in/handle/123456789/16586",
+              "topics": [
+                "Historical sources",
+                "Silk Route and pilgrimage",
+                "The Grand Tour",
+                "Modern tourism in India"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

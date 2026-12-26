@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.sqlite3*
+*.tar.gz
+*.zip
+.sites-runtime/
+.git
+.openai/*
+!.openai/hosting.json

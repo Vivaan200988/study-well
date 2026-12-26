@@ -1,0 +1,28 @@
+{
+  "limits": {
+    "title": 150,
+    "institution": 150,
+    "course": 120,
+    "level": 60,
+    "subject": 100,
+    "module": 100,
+    "body": 6000,
+    "answer": 3000,
+    "source": 500
+  },
+  "kinds": [
+    "Academic topic",
+    "Study material",
+    "Practice question",
+    "Previous year question",
+    "Revision task",
+    "Exam timetable"
+  ],
+  "statuses": [
+    "Draft",
+    "Pending",
+    "Published",
+    "Rejected",
+    "Archived"
+  ]
+}

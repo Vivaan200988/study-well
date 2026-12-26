@@ -1,0 +1,35 @@
+{
+  "BSC101": {
+    "name": "Applied Mathematics I",
+    "modules": [
+      ["Complex numbers", "Use De Moivre's theorem to connect powers of trigonometric functions with multiple angles.", "Calculate powers and roots in the complex plane."],
+      ["Hyperbolic functions and complex logarithms", "Work with circular, hyperbolic and inverse functions of complex arguments.", "Separate real and imaginary parts and evaluate complex logarithms."],
+      ["Partial derivatives", "Differentiate functions of two or three variables, including composite functions.", "Apply Euler's theorem to homogeneous functions of two variables."],
+      ["Extrema and higher derivatives", "Find local maxima and minima for functions of two independent variables.", "Compute successive derivatives and use the Leibniz rule for products."],
+      ["Matrices and linear systems", "Recognise Hermitian, skew-Hermitian, orthogonal and unitary matrices.", "Use echelon and normal forms to determine rank and test whether a linear system is consistent."],
+      ["Numerical equation solving", "Approximate roots with Newton-Raphson and false position (regula falsi).", "Compare Jacobi and Gauss-Seidel iterations for systems of linear equations."]
+    ]
+  },
+  "BSC201": {
+    "name": "Applied Mathematics II",
+    "modules": [
+      ["First-order differential equations", "Test whether an equation is exact, or find an integrating factor.", "Reduce a Bernoulli equation to linear form."],
+      ["Higher-order linear differential equations", "Find complementary and particular solutions for constant-coefficient equations.", "Use variation of parameters."],
+      ["Beta and gamma functions", "Use beta and gamma function identities to evaluate integrals.", "Differentiate an integral with fixed limits with respect to a parameter."],
+      ["Double integrals", "Describe a region using Cartesian or polar coordinates.", "Reverse the order of integration and use polar coordinates to evaluate a double integral."],
+      ["Triple integrals and applications", "Evaluate triple integrals in Cartesian, cylindrical and spherical coordinates.", "Use double integrals to calculate area or mass."],
+      ["Numerical ODEs and quadrature", "Compare Euler, modified Euler and fourth-order Runge-Kutta methods.", "Approximate a definite integral with the trapezoidal rule or Simpson's one-third and three-eighths rules."]
+    ]
+  },
+  "BSC102": {
+    "name": "Applied Physics",
+    "modules": [
+      ["Lasers", "Compare spontaneous and stimulated emission. Relate coherence to the properties of laser light.", "Explain how a barcode reader uses a laser."],
+      ["Fibre optics", "Relate total internal reflection to the acceptance angle and numerical aperture of an optical fibre.", "Compare single-mode and multimode fibres and explain how attenuation affects communication."],
+      ["Thin-film interference", "Identify the conditions for bright and dark fringes in reflected light.", "Use Newton's rings to relate the observed pattern to wavelength or refractive index."],
+      ["Electrodynamics", "Connect the divergence theorem and Stokes' theorem to electromagnetic fields.", "Explain the physical meaning of Maxwell's equations."],
+      ["Quantum mechanics", "Calculate a particle's de Broglie wavelength and interpret the energy levels in a rigid box.", "Explain quantum tunnelling and the idea of a qubit."],
+      ["Semiconductor physics", "Distinguish direct and indirect band gaps. Relate carrier mobility to conductivity.", "Compare Fermi levels in intrinsic and doped semiconductors."]
+    ]
+  }
+}
